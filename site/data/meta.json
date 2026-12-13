@@ -1,0 +1,106 @@
+{
+ "date": "2026-08-10",
+ "total": 505669,
+ "gu": {
+  "jongno": {
+   "name": "종로구",
+   "count": 21956
+  },
+  "jung": {
+   "name": "중구",
+   "count": 26080
+  },
+  "yongsan": {
+   "name": "용산구",
+   "count": 15104
+  },
+  "seongdong": {
+   "name": "성동구",
+   "count": 16319
+  },
+  "gwangjin": {
+   "name": "광진구",
+   "count": 16908
+  },
+  "dongdaemun": {
+   "name": "동대문구",
+   "count": 18194
+  },
+  "jungnang": {
+   "name": "중랑구",
+   "count": 15779
+  },
+  "seongbuk": {
+   "name": "성북구",
+   "count": 16095
+  },
+  "gangbuk": {
+   "name": "강북구",
+   "count": 12277
+  },
+  "dobong": {
+   "name": "도봉구",
+   "count": 11031
+  },
+  "nowon": {
+   "name": "노원구",
+   "count": 17062
+  },
+  "eunpyeong": {
+   "name": "은평구",
+   "count": 16801
+  },
+  "seodaemun": {
+   "name": "서대문구",
+   "count": 13086
+  },
+  "mapo": {
+   "name": "마포구",
+   "count": 28014
+  },
+  "yangcheon": {
+   "name": "양천구",
+   "count": 16850
+  },
+  "gangseo": {
+   "name": "강서구",
+   "count": 25633
+  },
+  "guro": {
+   "name": "구로구",
+   "count": 19397
+  },
+  "geumcheon": {
+   "name": "금천구",
+   "count": 14402
+  },
+  "yeongdeungpo": {
+   "name": "영등포구",
+   "count": 24816
+  },
+  "dongjak": {
+   "name": "동작구",
+   "count": 13940
+  },
+  "gwanak": {
+   "name": "관악구",
+   "count": 17946
+  },
+  "seocho": {
+   "name": "서초구",
+   "count": 29771
+  },
+  "gangnam": {
+   "name": "강남구",
+   "count": 47203
+  },
+  "songpa": {
+   "name": "송파구",
+   "count": 31229
+  },
+  "gangdong": {
+   "name": "강동구",
+   "count": 19776
+  }
+ }
+}
