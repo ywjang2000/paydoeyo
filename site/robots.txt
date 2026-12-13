@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://paydoeyo.kr/sitemap.xml
+Sitemap: https://paydoeyo.pages.dev/sitemap.xml

@@ -20,7 +20,7 @@ import openpyxl
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
-BASE = "https://paydoeyo.kr"
+BASE = "https://paydoeyo.pages.dev"
 DATA_DATE = sys.argv[2] if len(sys.argv) > 2 else "2026-08-10"
 DATA_DATE_KR = DATA_DATE.replace("-", ". ") + "."
 XLSX = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data" / "merchants_20260810.xlsx"
@@ -317,7 +317,7 @@ def page(title, desc, path, body, extra_head=""):
 가맹점 정보는 바뀔 수 있으니 결제 전 서울페이플러스 앱에서 최종 확인하세요.</p>
 <p class="gu-links">{gu_footer_links()}</p>
 <p><a href="/about/">소개·문의</a> · <a href="/guide/">이용 안내</a> · <a href="/privacy/">개인정보처리방침</a></p>
-<p>paydoeyo.kr</p>
+<p>paydoeyo.pages.dev</p>
 </div></footer>
 <script>window.PAYDOEYO_GU={json.dumps([{"name": g, "slug": s} for g, s in GU], ensure_ascii=False)};</script>
 <script src="/assets/search.js" defer></script>
@@ -555,7 +555,7 @@ def main():
     # 개인정보처리방침
     body = """
 <h1>개인정보처리방침</h1>
-<p class="lead">페이 돼요?(paydoeyo.kr)는 방문자의 개인정보를 소중히 다룹니다.</p>
+<p class="lead">페이 돼요?(paydoeyo.pages.dev)는 방문자의 개인정보를 소중히 다룹니다.</p>
 <div class="card">
 <h3>수집하는 정보</h3>
 <p>이 사이트는 회원가입이 없고, 이름·연락처 같은 개인정보를 직접 수집하지 않습니다.
